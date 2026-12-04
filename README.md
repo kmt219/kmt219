@@ -1,25 +1,17 @@
 ### Frontend developer building websites & interactive web apps
+![](https://komarev.com/ghpvc/?username=kmt219)
 
-I'm Krish, a Computer Science & Engineering student. Open to paid, remote frontend internships.
+CSE student (graduating 2027). shipped a live company website, a browser game and a crypto bridge prototype. open to paid remote frontend internships.
 
-**Work**  
-- [Ushma Healthcare](https://ushmahealthcare.com) - Built the complete website, with a project-cost calculator, PDF estimates and contact forms.
+**Work**
+- [Ushma Healthcare](https://ushmahealthcare.com) - built the full website for a hospital-planning company: 9 pages, 13 services, and a project-cost calculator that generates downloadable PDF estimates. Next.js, React, TypeScript, Tailwind CSS.
 
-**Projects**  
-- [ZWAP](https://github.com/kmt219/zwap) - Solana-to-Zcash bridge prototype with a Next.js interface and centralized relayer. Demo/testnet only; not audited or production-ready.
-- [Rush Rider](https://github.com/kmt219/rushrider) - A dirt-bike browser game that turns streaming crypto price charts into rideable terrain.
-- [Prediction-Market Leaderboard](https://github.com/Sumit4201k/predicting.top) - Team-built Next.js MVP with real time Web-socket APIs. Contributed layouts, routes and the recent-trades UI through [three merged PRs](https://github.com/Sumit4201k/predicting.top/pulls?q=is%3Apr+author%3Akmt219+is%3Aclosed).
+**Projects**
+- [ZWAP](https://github.com/kmt219/zwap) - Solana → Zcash bridge prototype (SOL/USDC → ZEC) with a Next.js interface over a centralized relayer. testnet demo, not audited.
+- [Rush Rider](https://github.com/kmt219/rushrider) - dirt-bike browser game that turns streaming crypto price charts (GoldRush WebSocket data) into rideable terrain. React, TypeScript, Matter.js physics, Canvas 2D, trick scoring.
+- [predicting.top](https://github.com/Sumit4201k/predicting.top) - trader leaderboard across Polymarket, Kalshi & Opinion Labs on realtime WebSocket APIs. built layouts, routes and the recent-trades UI ([3 merged PRs](https://github.com/Sumit4201k/predicting.top/pulls?q=is%3Apr+author%3Akmt219+is%3Aclosed)).
 
-**Stack**  
-HTML · CSS · JavaScript · React · Next.js · TypeScript · Tailwind CSS
+**Stack**
+HTML · CSS · JavaScript · React · Next.js · TypeScript · Tailwind CSS · Git · Vercel
 
-<details>
-<summary>More about my work</summary>
-
-- **Ushma Healthcare:** Next.js, React, TypeScript and Tailwind CSS. Responsive service pages, interactive forms, FAQs and a hospital project-cost calculator with downloadable estimates.
-- **Rush Rider:** React, TypeScript, Vite, Matter.js and Canvas 2D. GoldRush WebSocket market data, bike physics, keyboard controls, crash detection and trick scoring.
-- **Workflow:** Git, GitHub and Vercel.
-
-</details>
-
-<sub>Looking to build real products, learn from experienced developers and contribute to a frontend team.</sub>
+most active on [X/Twitter](https://x.com/kmt6460). dms open.
